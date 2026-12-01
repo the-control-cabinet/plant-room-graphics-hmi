@@ -1,9 +1,8 @@
-# Plant-Room Graphics: BMS-Style HMI in Home Assistant (Design Stage)
-
+# Plant-Room Graphics: BMS-Style HMI in Home Assistant
 **BMS graphics for the heating plant, built in Home Assistant: a schematic of the boiler, zone valves, cylinders and UFH plant with live values, states and alarms, designed to high-performance HMI principles (neutral backgrounds, colour reserved for abnormal states, consistent symbols and navigation), as a BMS graphics engineer would deliver.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet/the-control-cabinet)
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet)
 ![Domain](https://img.shields.io/badge/BMS-graphics%20HMI-blue)
 ![Status](https://img.shields.io/badge/Status-Design%20stage-yellow)
 
