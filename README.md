@@ -11,6 +11,8 @@
 > - **Live data:** temperatures, pressures, demands, boiler state, valve and pump states; FDD and alarm overlays.
 > - **Standards:** grey/neutral palette; colour only for alarms and abnormal states; consistent symbols; units on every value; two-click navigation.
 > - **Built with:** HA picture-elements over SVG schematics ⟨or a custom card; choose⟩.
+>
+> **Where it stands (9 Dec 2026):** design stage: graphics standards and page list written, boiler-page data live in HA; the symbol library and pages are next to build.
 
 **Portfolio position:** Management level · HMI/graphics. Data from: [plant monitoring](https://github.com/the-control-cabinet/heating-plant-monitoring-esphome) · [Evohome/RAMSES](https://github.com/the-control-cabinet/evohome-heating-controls-ramses-integration) · [FDD](https://github.com/the-control-cabinet/fdd-rules-heating-plant) · [alarms](https://github.com/the-control-cabinet/alarm-and-trend-strategy)
 
